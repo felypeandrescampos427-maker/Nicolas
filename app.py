@@ -5,7 +5,7 @@ from flask import Flask, render_template, request, redirect, url_for, flash
 from jinja2 import DictLoader
 
 IVA = 0.16
-STOCK_CRITICO = 10
+STOCK_CRITICO = 100
 
 
 # ───────────────────────── Base de datos ─────────────────────────
